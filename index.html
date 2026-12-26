@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelompok 3 | Kalkulus</title>
+
+    <!-- Menghubungkan CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <p class="subtitle">KALKULUS • TUGAS PROYEK KELOMPOK</p>
+            <h1>Turunan Fungsi Aljabar<br>& Eksponen</h1>
+            <p class="description">
+                Media pembelajaran interaktif Kelompok 3
+                untuk memahami turunan fungsi aljabar dan eksponen.
+            </p>
+        </div>
+    </header>
+
+    <!-- NAVIGASI -->
+   <nav class="sidebar">
+    <div class="logo">
+        <h2>KALKULUS</h2>
+        <p>Kelompok 3</p>
+    </div>
+
+    <button class="menu active" onclick="bukaHalaman('beranda', this)">
+        🏠 Beranda
+    </button>
+
+    <button class="menu" onclick="bukaHalaman('materi', this)">
+        📚 Materi Pembelajaran
+    </button>
+
+    <button class="menu" onclick="bukaHalaman('aturan', this)">
+        📖 Aturan Turunan
+    </button>
+
+    <button class="menu" onclick="bukaHalaman('kalkulator', this)">
+        🧮 Kalkulator
+    </button>
+
+    <button class="menu" onclick="bukaHalaman('contoh', this)">
+        📝 Contoh Penyelesaian
+    </button>
+
+    <button class="menu" onclick="bukaHalaman('latihan', this)">
+        ✍️ Latihan Soal
+    </button>
+</nav>
+    <main class="container">
+
+        <!-- MATERI -->
+        <section id="materi">
+            <h2>01. Materi Pembelajaran</h2>
+
+            <div class="grid">
+
+                <div class="card">
+                    <span class="badge">Fungsi Aljabar</span>
+                    <h3>Turunan Fungsi Aljabar</h3>
+
+                    <p>
+                        Turunan merupakan laju perubahan suatu
+                        fungsi terhadap variabelnya.
+                    </p>
+
+                    <div class="formula">
+                        f(x) = xⁿ
+                        <br>
+                        f'(x) = n · xⁿ⁻¹
+                    </div>
+
+                    <p>
+                        Materi meliputi aturan pangkat, hasil kali,
+                        hasil bagi, dan aturan rantai.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <span class="badge">Fungsi Eksponen</span>
+                    <h3>Turunan Fungsi Eksponen</h3>
+
+                    <div class="formula">
+                        (eˣ)' = eˣ
+                    </div>
+
+                    <div class="formula">
+                        (aˣ)' = aˣ ln(a)
+                    </div>
+
+                    <div class="formula">
+                        (eᵍ⁽ˣ⁾)' = eᵍ⁽ˣ⁾ · g'(x)
+                    </div>
+
+                    <div class="formula">
+                        (aᵍ⁽ˣ⁾)' = aᵍ⁽ˣ⁾ · ln(a) · g'(x)
+                    </div>
+
+                    <p>
+                        Basis a harus lebih besar dari nol.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ATURAN TURUNAN -->
+        <section id="aturan">
+            <h2>02. Aturan Turunan</h2>
+
+            <div class="grid">
+
+                <div class="card">
+                    <h3>Aturan Pangkat</h3>
+                    <div class="formula">
+                        f'(x) = n xⁿ⁻¹
+                    </div>
+                    <p>Contoh:</p>
+                    <p>f(x) = 3x⁴ - 2x² + 5</p>
+                    <div class="formula">
+                        f'(x) = 12x³ - 4x
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Aturan Hasil Kali</h3>
+                    <div class="formula">
+                        (u · v)' = u'v + uv'
+                    </div>
+                    <p>Contoh:</p>
+                    <p>f(x) = x² · eˣ</p>
+                    <div class="formula">
+                        f'(x) = 2xeˣ + x²eˣ
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Aturan Hasil Bagi</h3>
+                    <div class="formula">
+                        (u/v)' = (u'v - uv') / v²
+                    </div>
+                    <p>Contoh:</p>
+                    <p>f(x) = eˣ / x</p>
+                    <div class="formula">
+                        f'(x) = (xeˣ - eˣ) / x²
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Aturan Rantai</h3>
+                    <div class="formula">
+                        (f(g(x)))' = f'(g(x)) · g'(x)
+                    </div>
+                    <p>Contoh:</p>
+                    <p>f(x) = e^(x² + 3x)</p>
+                    <div class="formula">
+                        f'(x) = e^(x²+3x)(2x+3)
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- KALKULATOR -->
+        <section id="kalkulator">
+            <h2>03. Kalkulator Turunan</h2>
+
+            <div class="card">
+
+                <p>
+                    Masukkan bentuk fungsi untuk menghitung
+                    turunan pertama dan kedua.
+                </p>
+
+                <label for="jenis">Pilih Jenis Fungsi</label>
+                <select id="jenis">
+                    <option value="e">eˣ</option>
+                    <option value="a">aˣ</option>
+                    <option value="eg">eᵍ⁽ˣ⁾</option>
+                    <option value="ag">aᵍ⁽ˣ⁾</option>
+                </select>
+
+                <div id="basisArea">
+                    <label for="basis">Nilai Basis (a)</label>
+                    <input type="number" id="basis" value="2" step="any">
+                </div>
+
+                <label for="bentuk">Bentuk g(x)</label>
+                <select id="bentuk">
+                    <option value="polinom">
+                        Ax² + Bx + C
+                    </option>
+                    <option value="akar">
+                        √x
+                    </option>
+                </select>
+
+                <div id="koefisien">
+                    <label for="A">Koefisien A</label>
+                    <input type="number" id="A" value="1" step="any">
+
+                    <label for="B">Koefisien B</label>
+                    <input type="number" id="B" value="3" step="any">
+
+                    <label for="C">Konstanta C</label>
+                    <input type="number" id="C" value="0" step="any">
+                </div>
+
+                <button onclick="hitungTurunan()">
+                    Hitung Turunan
+                </button>
+
+                <div id="hasil" class="result">
+                    Hasil perhitungan akan muncul di sini.
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTOH -->
+        <section id="contoh">
+            <h2>04. Contoh Penyelesaian</h2>
+
+            <div class="card">
+                <h3>Menentukan turunan pertama dan kedua</h3>
+
+                <p>
+                    Diketahui:
+                </p>
+
+                <div class="formula">
+                    f(x) = e^(x² + 3x)
+                </div>
+
+                <p>Langkah 1: Tentukan fungsi dalam.</p>
+
+                <div class="formula">
+                    g(x) = x² + 3x
+                </div>
+
+                <p>Langkah 2: Turunkan fungsi dalam.</p>
+
+                <div class="formula">
+                    g'(x) = 2x + 3
+                </div>
+
+                <p>Langkah 3: Gunakan aturan rantai.</p>
+
+                <div class="formula">
+                    f'(x) = e^(x²+3x)(2x+3)
+                </div>
+
+                <p>Langkah 4: Turunan kedua.</p>
+
+                <div class="formula">
+                    f''(x) = e^(x²+3x)(4x²+12x+11)
+                </div>
+            </div>
+        </section>
+
+        <!-- LATIHAN -->
+        <section id="latihan">
+            <h2>05. Latihan Soal</h2>
+
+            <div class="card">
+                <h3>Uji Pemahaman</h3>
+
+                <p>
+                    Jika f(x) = e^(2x² - x), berapakah g'(x)?
+                </p>
+
+                <label class="option">
+                    <input type="radio" name="jawaban" value="A">
+                    A. 2x - 1
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="jawaban" value="B">
+                    B. 4x - 1
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="jawaban" value="C">
+                    C. 4x + 1
+                </label>
+
+                <button onclick="periksaJawaban()">
+                    Periksa Jawaban
+                </button>
+
+                <div id="feedback" class="result">
+                    Pilih jawaban terlebih dahulu.
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Kelompok 3 | Turunan Fungsi Aljabar dan Eksponen</p>
+        <p>Media Pembelajaran Kalkulus</p>
+    </footer>
+
+    <!-- Menghubungkan JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

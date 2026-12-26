@@ -1,0 +1,412 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f7fc;
+    color: #1e293b;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #172554, #2563eb, #0f766e);
+    color: white;
+    padding: 65px 20px 85px;
+    text-align: center;
+}
+
+.subtitle {
+    color: #bfdbfe;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+header h1 {
+    font-size: 42px;
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+.description {
+    color: #e0e7ff;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* NAVIGASI */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    background: white;
+    padding: 17px;
+    margin: -28px auto 30px;
+    max-width: 900px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    position: relative;
+}
+
+nav a {
+    text-decoration: none;
+    color: #1e3a8a;
+    font-weight: bold;
+    padding: 9px 16px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #2563eb;
+    color: white;
+}
+
+/* SECTION */
+section {
+    margin: 55px 0;
+    scroll-margin-top: 20px;
+}
+
+section h2 {
+    font-size: 27px;
+    color: #172554;
+    margin-bottom: 22px;
+    border-left: 5px solid #2563eb;
+    padding-left: 15px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.12);
+}
+
+.card h3 {
+    color: #1e40af;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.card p {
+    margin-bottom: 12px;
+}
+
+/* BADGE */
+.badge {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 5px 13px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* RUMUS */
+.formula {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    color: #172554;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    overflow-wrap: break-word;
+}
+
+/* FORM */
+label {
+    display: block;
+    font-weight: 600;
+    margin-top: 15px;
+    margin-bottom: 6px;
+}
+
+input[type="number"],
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+    background: white;
+}
+
+input:focus,
+select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* BUTTON */
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 18px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1d4ed8;
+    transform: scale(1.02);
+}
+
+/* HASIL */
+.result {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 10px;
+    min-height: 55px;
+    overflow-wrap: anywhere;
+}
+
+.result.success {
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+    color: #166534;
+}
+
+.result.error {
+    background: #fff1f2;
+    border-color: #fecdd3;
+    color: #be123c;
+}
+
+/* LATIHAN */
+.option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f8fafc;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.option input {
+    width: 17px;
+    height: 17px;
+}
+
+/* FOOTER */
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 60px;
+}
+
+footer p {
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+/* RESPONSIVE HP */
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 50px 15px 70px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        margin: -25px 12px 25px;
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+
+    section h2 {
+        font-size: 22px;
+    }
+
+    .card {
+        padding: 19px;
+    }
+
+    .formula {
+        font-size: 16px;
+    }
+}
+/* LAYOUT DASHBOARD */
+
+body {
+    display: flex;
+    min-height: 100vh;
+    background: #f1f5f9;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 260px;
+    min-width: 260px;
+    background: #172554;
+    min-height: 100vh;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.logo {
+    color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.logo h2 {
+    color: white;
+    border: none;
+    padding: 0;
+}
+
+.logo p {
+    color: #bfdbfe;
+}
+
+/* MENU */
+
+.menu {
+    background: transparent;
+    color: #cbd5e1;
+    text-align: left;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 0;
+    font-size: 14px;
+}
+
+.menu:hover,
+.menu.active {
+    background: #2563eb;
+    color: white;
+    transform: none;
+}
+
+/* KONTEN */
+
+main.container {
+    flex: 1;
+    width: calc(100% - 260px);
+    max-width: none;
+    padding: 35px;
+    overflow-x: hidden;
+}
+
+/* HALAMAN TERPISAH */
+
+.halaman {
+    display: none;
+    margin: 0;
+    animation: muncul 0.3s ease;
+}
+
+.halaman.aktif {
+    display: block;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HEADER DAN FOOTER LAMA DISEMBUNYIKAN */
+
+body > header,
+body > footer {
+    display: none;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        display: block;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+        padding: 15px;
+    }
+
+    .logo {
+        margin-bottom: 5px;
+    }
+
+    .menu {
+        width: 100%;
+    }
+
+    main.container {
+        width: 100%;
+        padding: 20px 15px;
+    }
+}
